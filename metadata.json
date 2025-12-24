@@ -1,0 +1,5 @@
+{
+  "name": "Calendar Breaker",
+  "description": "A productivity-themed brick breaker where you smash through your Google Calendar meetings. As levels progress, meetings get shorter and more frequent!",
+  "requestFramePermissions": []
+}
